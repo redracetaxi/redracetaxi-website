@@ -218,7 +218,7 @@ if (bookingDate || bookingTime) {
 
   
 const API_URL =
-  "https://purpletaxi-backend.onrender.com/api/bookings";
+  "https://redracetaxi-backend.onrender.com/api/bookings";
 
   const whatsappNumber = "917871483345";
 
